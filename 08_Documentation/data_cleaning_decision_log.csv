@@ -1,0 +1,8 @@
+Issue,Affected_Records,Action,Reason
+Invalid loan IDs,33.0,Quarantined and excluded,Preserve loan-level data integrity
+Duplicate loan IDs,0.0,No removal required,Valid loan IDs are unique
+Zero annual income,1667.0,Retained and flagged,Preserve potentially valid observations
+Negative DTI,2.0,Converted to missing and flagged,Prevent invalid financial interpretation
+Missing employment length,146907.0,Replaced with Unknown,Avoid assuming employment duration
+Numerical missing values,,Preserved for model preprocessing,Prevent premature imputation and data leakage
+Unstandardized dates and loan terms,2260668.0,Standardization applied,Enable consistent financial and temporal analysis
