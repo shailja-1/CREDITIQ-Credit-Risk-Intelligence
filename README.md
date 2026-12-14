@@ -215,19 +215,20 @@ The dashboard contains four analytical pages:
 ### Page 1 — Executive Portfolio Overview
 
 Portfolio KPIs, monthly lending trends, loan grade distribution, and geographic exposure.
+![Executive Portfolio Overview](05_Dashboard/Screenshots/01_executive_overview.png)
 
 ### Page 2 — Credit Risk Intelligence
 
 Historical charge-off rates, interest rate analysis, geographic risk, and conditional-formatting risk matrix.
-
+![Credit Risk Intelligence](05_Dashboard/Screenshots/02_credit_risk.png)
 ### Page 3 — Predictive Model Performance
 
 Model evaluation metrics, champion-challenger comparison, coefficient analysis, and threshold optimization.
-
+![Predictive Model Performance](05_Dashboard/Screenshots/03_model_performance.png)
 ### Page 4 — Economic Stress Testing
 
 Expected loss KPIs, economic scenario comparison, risk concentration, and scenario risk matrix.
-
+![Economic Stress Testing](05_Dashboard/Screenshots/04_stress_testing.png)
 ## 11. Key Business Findings
 
 - Historical charge-off rates increased from 6.04% for Grade A loans to 49.93% for Grade G loans.
