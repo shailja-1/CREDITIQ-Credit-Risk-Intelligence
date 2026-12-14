@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large datasets
+01_Raw_Data/
+09_Processed_Data/
+*.gz
+*.zip
+
+# Credentials
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Mac system files
+.DS_Store
